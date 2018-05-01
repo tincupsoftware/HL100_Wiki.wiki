@@ -44,4 +44,4 @@ Back-end:
 
 API:
 
-* Trilio SMS
+* Twilio SMS
